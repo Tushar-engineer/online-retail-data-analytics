@@ -1,0 +1,23 @@
+
+# Original dataset
+Online Retail.xlsx
+
+# Customer-level analysis output
+rfm_analysis_results.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Project instruction PDF
+*.pdf
