@@ -8,6 +8,7 @@
 """
 
 # ── Standard library ──────────────────────────────────────────
+import os
 import warnings
 warnings.filterwarnings("ignore")
 
@@ -99,8 +100,11 @@ h1, h2, h3, h4 { color: #ffffff; }
 # ══════════════════════════════════════════════════════════════
 @st.cache_data(show_spinner="⏳ Loading dataset…")
 def load_data():
-    """Read and clean the Online Retail Excel file."""
-    df = pd.read_excel("Online Retail.xlsx")
+    """Read and clean the Online Retail dataset."""
+    if os.path.exists("online_retail.csv.gz"):
+        df = pd.read_csv("online_retail.csv.gz", low_memory=False)
+    else:
+        df = pd.read_excel("Online Retail.xlsx")
 
     # ── Cleaning pipeline ────────────────────────────────────
     df = df.drop_duplicates()                              # remove duplicate rows
