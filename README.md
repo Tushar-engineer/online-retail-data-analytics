@@ -1,5 +1,11 @@
 # Online Retail Data Analytics & Customer Segmentation
 
+## 🚀 Live Interactive Dashboard
+
+Explore the deployed Streamlit application:
+
+[👉 View Live Dashboard](https://online-retail-data-analytics.streamlit.app/)
+
 ## Project Overview
 This project focuses on analyzing an online retail dataset to understand sales performance, customer purchasing behavior, product performance, and customer segmentation.
 
@@ -25,15 +31,17 @@ The project uses Python for data cleaning, exploratory data analysis (EDA), RFM 
 
 ## Project Structure
 ```text
-online_retail/
+online-retail-data-analytics/
 │
-├── retail_data_analysis.ipynb
-├── rfm_analysis.ipynb
-├── dashbord.py
-├── analysis_report.md
-├── requirements.txt
 ├── screenshots/
-└── .gitignore
+├── .gitignore
+├── README.md
+├── analysis_report.md
+├── dashboard.py
+├── online_retail.csv.gz
+├── requirements.txt
+├── retail_data_analysis.ipynb
+└── rfm_analysis.ipynb
 ```
 
 ## Key Results
@@ -76,7 +84,7 @@ pip install -r requirements.txt
 4. Run the dashboard:
 
 ```bash
-streamlit run dashbord.py
+streamlit run dashboard.py
 ```
 
 ## Note
