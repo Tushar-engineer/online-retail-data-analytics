@@ -71,6 +71,20 @@ The Streamlit dashboard includes:
 - Customer RFM
 - Categories
 
+## Dashboard Screenshots
+
+### 1. Overview
+![Overview](screenshots/01%20%E2%80%94%20Overview.png)
+
+### 2. Sales Trends
+![Sales Trends](screenshots/02%20%E2%80%94%20Sales%20Trends.png)
+
+### 3. Customer RFM
+![Customer RFM](screenshots/03%20%E2%80%94%20Customer%20RFM.png)
+
+### 4. Categories
+![Categories](screenshots/04%20%E2%80%94%20Categories.png)
+
 ## How to Run the Project
 
 1. Clone this repository.
